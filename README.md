@@ -5,6 +5,7 @@ Weekly updates for the Floods and Droughts Research Infrastructure Work Package 
 [https://fdri.org.uk/](https://fdri.org.uk/)
 
 ### 2026
+- [Week 45](weeknotes/2026/45.md)
 - [Week 44](weeknotes/2026/44.md)
 - [Week 43](weeknotes/2026/43.md)
 - [Week 36](weeknotes/2026/36.md)
